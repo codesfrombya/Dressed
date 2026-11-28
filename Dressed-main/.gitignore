@@ -1,0 +1,10 @@
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+**/.venv/
+**/__pycache__/
+**/dist/
+**/storage/*
+!**/storage/.gitkeep
+.DS_Store
